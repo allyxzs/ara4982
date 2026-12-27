@@ -1,0 +1,10 @@
+name: ara4982
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Applied Minimalism Chronicler — applied minimalism chronicler with timeline, milestones, notes and retrospective (ARA 4982, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4982:
+    main: src/main.cr
